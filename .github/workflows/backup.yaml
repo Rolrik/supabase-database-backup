@@ -40,7 +40,7 @@ jobs:
 
       - name: Create timestamp folder
         if: env.BACKUP_ENABLED == 'true'
-        run: mkdir -p prisma/backups
+        run: mkdir -p figouzescastagne/backups
 
       - name: Backup roles
         if: env.BACKUP_ENABLED == 'true'
